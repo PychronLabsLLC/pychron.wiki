@@ -23,9 +23,9 @@ use_end=False
   <manager enabled="true">stage_manager</manager>
   <klass>ChromiumCO2Manager</klass>
   <communications>
-  <host></host>
-  <port>1234</port>
-  <use_end>True</use_end>
+    <host></host>
+    <port>1234</port>
+    <use_end>True</use_end>
   </communications>
   <mode>client</mode>
 </plugin> 
